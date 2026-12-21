@@ -6,7 +6,7 @@ Currently doing an MSc in Computer Science with Cyber Security (Sunderland). Cer
 
 ### Labs
 
-- [llm-threat-detection-lab](https://github.com/mourafik07/llm-threat-detection-lab) - logging proxy in front of Ollama, LLM attacks mapped to MITRE ATLAS / OWASP LLM Top 10, detections for Wazuh, Sigma and KQL
+- [llm-threat-detection-lab](https://github.com/mourafik07/llm-threat-detection-lab) - logging proxy in front of Ollama, LLM attacks mapped to MITRE ATLAS / OWASP LLM Top 10, detections for Wazuh, Sigma and KQL ([dashboard demo](https://mourafik07.github.io/llm-dashboard/?demo))
 - [soc-detection-engineering-lab](https://github.com/mourafik07/soc-detection-engineering-lab) - Wazuh + Sysmon lab, rules for PowerShell abuse, AMSI bypass, certutil and other LOLBins, mapped to ATT&CK
 - [sentinel-kql-security-operations](https://github.com/mourafik07/sentinel-kql-security-operations) - Sentinel analytics rules, KQL hunts, watchlists and playbooks
 
@@ -14,4 +14,4 @@ Currently doing an MSc in Computer Science with Cyber Security (Sunderland). Cer
 
 Sentinel, Splunk, Wazuh, Defender XDR, CrowdStrike Falcon, KQL, Sigma, MISP, OpenCTI, Python, PowerShell
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/imad-mourafik).
+Portfolio: [mourafik07.github.io](https://mourafik07.github.io) · [LinkedIn](https://www.linkedin.com/in/imad-mourafik)
