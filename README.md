@@ -1,6 +1,6 @@
 ## Imad Mourafik
 
-SOC analyst based in Dubai. Day to day I work in a 24/7 SOC triaging alerts in Sentinel, Splunk and Wazuh. Outside work I build home labs, lately mostly around detecting attacks on LLMs, since nobody seems to be logging those yet.
+Cyber Security Analyst based in Dubai. Day to day I work in a 24/7 SOC triaging alerts in Sentinel, Splunk and Wazuh. Outside work I build home labs, lately mostly around detecting attacks on LLMs, since nobody seems to be logging those yet.
 
 Currently doing an MSc in Computer Science with Cyber Security (Sunderland). Certs: SC-200, Security+, BTL1.
 
